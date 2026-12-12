@@ -113,3 +113,56 @@
   [data-project="research-skills"] #sidebar .inner::after { display: none; }
   [data-project="research-skills"] #menu { display: none; }
 }
+
+/* Hands-on examples in the original HTML5 UP banners */
+[data-project] .tryout {
+  text-align:left; padding:clamp(18px,2vw,30px); margin:0; width:100%; max-width:30rem;
+  background:#ffffff12; border:1px solid #ffffff38; border-radius:22px;
+  backdrop-filter:blur(16px);box-shadow:0 18px 46px #17132922;
+  font:500 16px/1.55 system-ui,sans-serif; color:white;
+}
+[data-project] .tryout small {font:600 12px/1.5 system-ui;letter-spacing:.08em;text-transform:uppercase;opacity:.88}
+[data-project] .tryout output {display:block;font:700 21px/1.36 "Comic Neue",cursive;margin:16px 0;color:white}
+[data-project] .tryout button {padding:0 13px;border-radius:36px;text-transform:none;font:600 13px/36px system-ui;height:36px;letter-spacing:0;white-space:nowrap}
+[data-project] .tryout button[aria-pressed=true] {background:#fff;color:#144056!important}
+[data-project] .choices {display:flex;flex-wrap:wrap;gap:9px;margin-top:17px}
+[data-project] .tryout summary {cursor:pointer;color:#ffe7bb}
+[data-project] .tryout details {margin-bottom:18px}
+[data-project] .tryout details div {padding-top:10px}
+[data-project="deep-research"] #banner {background:radial-gradient(ellipse at 88% 5%,#348484,transparent 62%),#16293e}
+[data-project="deep-research"] #banner h2 {border:0}
+[data-project="deep-research"] #banner .inner {width:min(90%,75rem)}
+[data-project="offer-pilot"] #intro {background:radial-gradient(ellipse at 90% 90%,#b46598,transparent 60%),linear-gradient(110deg,#33245a,#62509c)}
+[data-project="offer-pilot"] .interview-transcript dd {background:#ffffff14;padding:12px 20px;border-radius:3px 18px 18px;width:fit-content}
+[data-project="fpga-optimization"] #intro {background:linear-gradient(90deg,#50ffdd0c 1px,transparent 1px),linear-gradient(#50ffdd0c 1px,transparent 1px),radial-gradient(ellipse at 83% 60%,#17515a,#101e30 74%);background-size:28px 28px,28px 28px,auto;min-height:auto;padding:5rem 6%}
+[data-project="fpga-optimization"] #intro h1 {font-size:clamp(2rem,5vw,5rem)}
+[data-project="fpga-optimization"] .tryout label {display:flex;align-items:center;flex-wrap:wrap;gap:10px;font:500 14px system-ui;text-transform:none;letter-spacing:0;margin:16px 0}
+[data-project="fpga-optimization"] .tryout input {flex:1;min-width:72px;width:42%;accent-color:#71f9d3}
+[data-project="fpga-optimization"] .tryout output {color:#83ffdf;font:600 34px monospace;margin-bottom:0}
+[data-project="research-skills"] #main {background:#fffcf7}
+[data-project="research-skills"] .tryout {background:#fff8eb;color:#923445;border-color:#e6d3b7;box-shadow:5px 6px 0 #f0e1c8}
+[data-project="research-skills"] #catalog .posts {gap:12px;background:transparent;border:0}
+[data-project="research-skills"] #catalog .posts article {border:1px solid #e8ded4;border-radius:14px}
+[data-project="research-skills"] #catalog .posts article:hover {border-color:#ab4c45}
+[data-project] .hands {display:grid;grid-template-columns:minmax(0,1.18fr) minmax(310px,1fr);gap:4%;align-items:center;width:100%}
+[data-project] .hands>div:first-child {min-width:0}
+[data-project] .hands ul.actions {flex-wrap:wrap;row-gap:10px;margin-bottom:0}
+[data-project] .hands .button {border-radius:28px}
+@media(max-width:1000px) {
+  [data-project] .hands {grid-template-columns:1fr;gap:24px}
+  [data-project] .tryout {max-width:none}
+}
+@media(max-width:480px){
+  [data-project] .hands ul.actions li {padding-left:0;width:100%}
+  [data-project] .hands ul.actions {margin-left:0}
+  [data-project] .tryout button {padding-inline:9px}
+}
+[data-project="fpga-optimization"] #intro .tryout label {color:#ebffff}
+[data-project="fpga-optimization"] #intro input[type=range] {appearance:auto;background:transparent;cursor:pointer}
+[data-project="research-skills"] #header {padding-top:2.5rem}
+[data-project="research-skills"] .tryout button {color:#952d37!important;box-shadow:inset 0 0 0 1px #c87d75}
+[data-project="deep-research"] #banner p {line-height:1.55}
+[data-project] .hands a.button {font-size:13px;letter-spacing:.04em}
+@media(max-width:500px){
+  [data-project] .choices {display:grid;grid-template-columns:1fr 1fr}
+}

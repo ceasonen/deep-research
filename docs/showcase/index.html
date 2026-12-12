@@ -7,7 +7,7 @@
   <meta name="description" content="AutoSearch AI connects research search, citations, and an integrated paper reader.">
   <title>AutoSearch AI · Research with sources</title>
   <link rel="stylesheet" href="./assets/vendor/solid-state/main.css">
-  <link rel="stylesheet" href="./assets/css/project-templates.css?v=projects-2">
+  <link rel="stylesheet" href="./assets/css/project-templates.css?v=interactive-3">
 </head>
 <body data-project="deep-research">
   <div id="page-wrapper">
@@ -19,12 +19,25 @@
     </header>
     <section id="banner">
       <div class="inner">
-        <h2>AutoSearch AI</h2>
+        <div class="hands"><div><h2>AutoSearch AI</h2>
         <p>Search the web and arXiv, follow citations, and read papers in one place.</p>
         <ul class="actions">
           <li><a class="button primary" href="#workflow">Search modes</a></li>
-          <li><a class="button" href="https://github.com/ceasonen/deep-research">Source code</a></li>
-        </ul>
+          <li><a class="button" href="https://github.com/ceasonen/deep-research">☆ GitHub</a></li>
+        </ul></div>
+<section class="tryout" aria-label="Search mode examples">
+  <small>Which search fits your question?</small>
+  <div class="choices"><button aria-pressed="true">Quick</button><button>Deep</button><button>Academic</button><button>arXiv</button></div>
+  <output>What is a vision transformer?</output>
+</section>
+<script>
+const examples = ['What is a vision transformer?', 'How do open models compare on long video tasks across benchmarks?', 'Which papers test whether visual reasoning transfers to generation?', 'Which new preprints study efficient multimodal training?'];
+const modes = document.querySelectorAll('.choices button');
+modes.forEach((button,i) => button.onclick = () => {
+  modes.forEach(b => b.setAttribute('aria-pressed', b === button));
+  document.querySelector('.tryout output').textContent = examples[i];
+});
+</script></div>
       </div>
     </section>
     <main id="wrapper">
